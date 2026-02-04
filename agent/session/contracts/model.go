@@ -72,6 +72,7 @@ type ShellProperties struct {
 
 type ShellConfig struct {
 	Commands              string      `json:"commands" yaml:"commands"`
+	Shell                 string      `json:"shell" yaml:"shell"`
 	RunAsElevated         bool        `json:"runAsElevated" yaml:"runAsElevated"`
 	SeparateOutputStream  interface{} `json:"separateOutputStream" yaml:"separateOutputStream"`
 	StdOutSeparatorPrefix string      `json:"stdOutSeparatorPrefix" yaml:"stdOutSeparatorPrefix"`

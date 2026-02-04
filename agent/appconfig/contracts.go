@@ -93,6 +93,7 @@ type MgsConfig struct {
 	SessionWorkersLimit           int
 	SessionWorkerBufferLimit      int
 	DeniedPortForwardingRemoteIPs []string
+	DefaultShell                  string
 }
 
 // KmsConfig represents configuration for Key Management Service

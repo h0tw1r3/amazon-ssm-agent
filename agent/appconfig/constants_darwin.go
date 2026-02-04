@@ -36,6 +36,9 @@ var (
 	// DaemonRoot specifies the directory where daemon registration information is stored
 	DaemonRoot = DefaultProgramFolder + "daemons"
 
+	// DefaultShellPath is the default shell command for sessions
+	DefaultShellPath = "/bin/sh"
+
 	// LocalCommandRoot specifies the directory where users can submit command documents offline
 	LocalCommandRoot = DefaultProgramFolder + "localcommands"
 

@@ -34,6 +34,10 @@ func GetShellCommand(shellProps mgsContracts.ShellProperties) string {
 	return shellProps.Linux.Commands
 }
 
+func GetShell(shellProps mgsContracts.ShellProperties) string {
+	return shellProps.Linux.Shell
+}
+
 func GetRunAsElevated(shellProps mgsContracts.ShellProperties) bool {
 	return shellProps.Linux.RunAsElevated
 }
